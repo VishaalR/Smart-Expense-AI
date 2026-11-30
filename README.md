@@ -1,4 +1,4 @@
-# SMARTEXPENSEAI 💰🤖
+# SMART EXPENSE AI 
 > **"AI-Powered Personal Expense Tracking and Prediction System"**
 
 SmartExpenseAI is a complete, production-quality personal finance web application built using Python 3.11, FastAPI, SQLAlchemy, SQLite, Scikit-Learn, and Vanilla HTML5/CSS3/JavaScript with Chart.js.
@@ -29,7 +29,7 @@ It features genuine machine learning time-series forecasting of monthly expenses
 
 ## 🛠️ Technology Stack
 
-- **Backend**: Python 3.11, FastAPI, Uvicorn, SQLAlchemy 2.0 ORM, SQLite, Pydantic v2, PyJWT, Passlib (bcrypt).
+- **Backend**: Python 3.11, FastAPI, Uvicorn, SQLAlchemy 2.0 ORM, SQLite, Pydantic v2, PyJWT, Bcrypt.
 - **Data & ML**: Pandas, NumPy, Scikit-Learn, Joblib.
 - **Frontend**: HTML5, CSS3 (Vanilla Glassmorphism), Vanilla JavaScript, Chart.js.
 - **Testing**: Pytest, Httpx.
@@ -52,6 +52,7 @@ SmartExpenseAI/
 ├── models/             # Saved Joblib Trained ML Models
 ├── tests/              # Pytest Unit & Integration Tests
 ├── .env.example
+├── render.yaml         # Render deployment blueprint
 ├── requirements.txt
 ├── README.md
 └── run.py              # Application Entry Point
@@ -76,6 +77,9 @@ python -m venv venv
 
 # Install required dependencies
 pip install -r requirements.txt
+
+# Configure environment variables (optional for local SQLite development)
+copy .env.example .env
 ```
 
 ---
