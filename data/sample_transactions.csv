@@ -1,0 +1,78 @@
+date,description,amount,type,category,payment_method
+2026-01-01,Monthly Salary,45000.00,INCOME,Salary,BANK_TRANSFER
+2026-01-02,House Rent,12000.00,EXPENSE,Rent,BANK_TRANSFER
+2026-01-03,Supermarket Grocery,3450.00,EXPENSE,Food,CARD
+2026-01-05,Electricity Bill,1450.00,EXPENSE,Utilities,UPI
+2026-01-08,Freelance Web Project,8500.00,INCOME,Freelance,UPI
+2026-01-10,Fuel Fill-up,1800.00,EXPENSE,Transport,CARD
+2026-01-14,Restaurant Dinner,1250.00,EXPENSE,Food,UPI
+2026-01-18,Amazon Electronics,4500.00,EXPENSE,Shopping,CARD
+2026-01-22,Pharmacy & Medicine,850.00,EXPENSE,Healthcare,UPI
+2026-01-25,Netflix & Spotify,799.00,EXPENSE,Subscriptions,CARD
+2026-01-28,Movie & Gaming,1100.00,EXPENSE,Entertainment,UPI
+2026-02-01,Monthly Salary,45000.00,INCOME,Salary,BANK_TRANSFER
+2026-02-02,House Rent,12000.00,EXPENSE,Rent,BANK_TRANSFER
+2026-02-04,Grocery Supplies,3800.00,EXPENSE,Food,CARD
+2026-02-06,Electricity & Water Bill,1600.00,EXPENSE,Utilities,UPI
+2026-02-09,Freelance Design Task,6000.00,INCOME,Freelance,UPI
+2026-02-12,Metro Pass & Taxi,1950.00,EXPENSE,Transport,UPI
+2026-02-15,Clothing Store,3200.00,EXPENSE,Shopping,CARD
+2026-02-20,Doctor Consultation,1200.00,EXPENSE,Healthcare,CASH
+2026-02-24,Subscriptions,799.00,EXPENSE,Subscriptions,CARD
+2026-02-27,Dining Out,1400.00,EXPENSE,Food,UPI
+2026-03-01,Monthly Salary,45000.00,INCOME,Salary,BANK_TRANSFER
+2026-03-02,House Rent,12000.00,EXPENSE,Rent,BANK_TRANSFER
+2026-03-05,Weekly Market Grocery,4100.00,EXPENSE,Food,CARD
+2026-03-08,Utility Bills,1500.00,EXPENSE,Utilities,UPI
+2026-03-11,Freelance Consulting,12000.00,INCOME,Freelance,BANK_TRANSFER
+2026-03-14,Car Fuel & Tolls,2200.00,EXPENSE,Transport,CARD
+2026-03-18,Myntra Fashion Sale,5400.00,EXPENSE,Shopping,CARD
+2026-03-22,Health Checkup,1500.00,EXPENSE,Healthcare,UPI
+2026-03-26,Concert Ticket,2500.00,EXPENSE,Entertainment,UPI
+2026-03-29,Digital Subscriptions,799.00,EXPENSE,Subscriptions,CARD
+2026-04-01,Monthly Salary,48000.00,INCOME,Salary,BANK_TRANSFER
+2026-04-02,House Rent,12000.00,EXPENSE,Rent,BANK_TRANSFER
+2026-04-04,Organic Grocery,3900.00,EXPENSE,Food,CARD
+2026-04-07,Electricity & Broadband,1850.00,EXPENSE,Utilities,UPI
+2026-04-10,Fuel Expense,2100.00,EXPENSE,Transport,UPI
+2026-04-15,Gadgets & Headphones,3800.00,EXPENSE,Shopping,CARD
+2026-04-19,Weekend Cafe & Dining,1650.00,EXPENSE,Food,UPI
+2026-04-24,Subscriptions Renewal,799.00,EXPENSE,Subscriptions,CARD
+2026-04-28,Dental Clinic,1100.00,EXPENSE,Healthcare,UPI
+2026-05-01,Monthly Salary,48000.00,INCOME,Salary,BANK_TRANSFER
+2026-05-02,House Rent,12000.00,EXPENSE,Rent,BANK_TRANSFER
+2026-05-05,Supermarket Stockup,4250.00,EXPENSE,Food,CARD
+2026-05-08,Freelance Coding,9500.00,INCOME,Freelance,UPI
+2026-05-10,Utility Bills,1700.00,EXPENSE,Utilities,UPI
+2026-05-13,Gasoline & Parking,2300.00,EXPENSE,Transport,CARD
+2026-05-18,Home Decor & Supplies,4900.00,EXPENSE,Shopping,CARD
+2026-05-23,Fine Dining Weekend,2100.00,EXPENSE,Food,UPI
+2026-05-27,Software Subscriptions,799.00,EXPENSE,Subscriptions,CARD
+2026-06-01,Monthly Salary,48000.00,INCOME,Salary,BANK_TRANSFER
+2026-06-02,House Rent,12000.00,EXPENSE,Rent,BANK_TRANSFER
+2026-06-04,Grocery & Household,4300.00,EXPENSE,Food,CARD
+2026-06-07,Electricity & Water,1900.00,EXPENSE,Utilities,UPI
+2026-06-11,Vehicle Maintenance,3500.00,EXPENSE,Transport,CARD
+2026-06-16,Footwear & Clothes,2800.00,EXPENSE,Shopping,CARD
+2026-06-21,Medical Diagnostics,1400.00,EXPENSE,Healthcare,UPI
+2026-06-25,Theater & Movies,1350.00,EXPENSE,Entertainment,UPI
+2026-06-28,App Subscriptions,799.00,EXPENSE,Subscriptions,CARD
+2026-07-01,Monthly Salary,48000.00,INCOME,Salary,BANK_TRANSFER
+2026-07-02,House Rent,12000.00,EXPENSE,Rent,BANK_TRANSFER
+2026-07-05,Weekly Groceries,4450.00,EXPENSE,Food,CARD
+2026-07-08,Freelance Project Bonus,10500.00,INCOME,Freelance,BANK_TRANSFER
+2026-07-10,Utilities & Power,1950.00,EXPENSE,Utilities,UPI
+2026-07-14,Commute & Travel Pass,2400.00,EXPENSE,Transport,CARD
+2026-07-18,Electronics Purchase,6200.00,EXPENSE,Shopping,CARD
+2026-07-22,Family Dining,1850.00,EXPENSE,Food,UPI
+2026-07-26,Monthly Subscriptions,799.00,EXPENSE,Subscriptions,CARD
+2026-07-29,Gym & Health Fitness,2000.00,EXPENSE,Healthcare,UPI
+2026-08-01,Monthly Salary,48000.00,INCOME,Salary,BANK_TRANSFER
+2026-08-02,House Rent,12000.00,EXPENSE,Rent,BANK_TRANSFER
+2026-08-04,Mid-month Groceries,4600.00,EXPENSE,Food,CARD
+2026-08-07,Electricity & Broadband,2050.00,EXPENSE,Utilities,UPI
+2026-08-10,Fuel Fill,2500.00,EXPENSE,Transport,CARD
+2026-08-15,New Laptop Accessory,8500.00,EXPENSE,Shopping,CARD
+2026-08-18,Weekend Outing,1900.00,EXPENSE,Food,UPI
+2026-08-22,Subscriptions,799.00,EXPENSE,Subscriptions,CARD
+2026-08-25,Doctor Fee,950.00,EXPENSE,Healthcare,UPI

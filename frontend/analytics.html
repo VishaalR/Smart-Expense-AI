@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics & AI Insights - SmartExpenseAI</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="/dashboard" class="nav-brand">
+            <div class="nav-brand-icon">₹</div>
+            SmartExpense<span>AI</span>
+        </a>
+
+        <ul class="nav-menu">
+            <li><a href="/dashboard" class="nav-link">Dashboard</a></li>
+            <li><a href="/transactions" class="nav-link">Transactions</a></li>
+            <li><a href="/budgets" class="nav-link">Budgets</a></li>
+            <li><a href="/analytics" class="nav-link active">Analytics</a></li>
+            <li><a href="/predictions" class="nav-link">ML Forecast</a></li>
+        </ul>
+
+        <div id="user-profile"></div>
+    </nav>
+
+    <main class="container">
+        <div class="page-header">
+            <div>
+                <h1 class="page-title">Spending Analytics & AI Insights</h1>
+                <p class="page-subtitle">Deep dive into your income streams, expense patterns, and financial health</p>
+            </div>
+        </div>
+
+        <!-- Metric Summary Cards -->
+        <div class="grid-4">
+            <div class="card metric-card income">
+                <div class="metric-title">All-Time Income</div>
+                <div class="metric-value" id="ana-income">₹0.00</div>
+                <div class="metric-subtitle">Total recorded income</div>
+            </div>
+
+            <div class="card metric-card expense">
+                <div class="metric-title">All-Time Expense</div>
+                <div class="metric-value" id="ana-expense">₹0.00</div>
+                <div class="metric-subtitle">Total recorded expenses</div>
+            </div>
+
+            <div class="card metric-card">
+                <div class="metric-title">Net Balance</div>
+                <div class="metric-value" id="ana-balance">₹0.00</div>
+                <div class="metric-subtitle">Net accumulated balance</div>
+            </div>
+
+            <div class="card metric-card savings">
+                <div class="metric-title">Savings Ratio</div>
+                <div class="metric-value" id="ana-savings-rate">0.0%</div>
+                <div class="metric-subtitle">Current month savings rate</div>
+            </div>
+        </div>
+
+        <!-- Charts Grid -->
+        <div class="grid-2">
+            <div class="card">
+                <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 1rem;">12-Month Financial Trend</h3>
+                <div style="height: 300px; position: relative;">
+                    <canvas id="analyticsTrendChart"></canvas>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 1rem;">Category Spending Totals</h3>
+                <div style="height: 300px; position: relative;">
+                    <canvas id="analyticsCategoryChart"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <!-- AI Financial Insights -->
+        <div class="card" style="margin-bottom: 2rem;">
+            <h3 style="font-size: 1.2rem; font-weight: 700; margin-bottom: 1rem; color: #a5b4fc;">💡 Rule-Based AI Financial Insights</h3>
+            <div id="insights-container">
+                <div style="color: var(--text-muted); padding: 1rem;">Generating insights from your transaction history...</div>
+            </div>
+        </div>
+
+        <!-- Unusual Spending / Anomaly Alerts -->
+        <div class="card" style="margin-bottom: 2rem;">
+            <h3 style="font-size: 1.2rem; font-weight: 700; margin-bottom: 1rem; color: #f87171;">⚡ Unusual Spending & Anomaly Detection</h3>
+            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1rem;">
+                Evaluates transactions using IsolationForest and robust statistical Z-Scores to highlight statistical outliers.
+            </p>
+            <div id="anomalies-container">
+                <div style="color: var(--text-muted); padding: 1rem;">Analyzing transaction patterns...</div>
+            </div>
+        </div>
+    </main>
+
+    <script src="/static/js/api.js"></script>
+    <script src="/static/js/auth.js"></script>
+    <script src="/static/js/analytics.js"></script>
+</body>
+</html>

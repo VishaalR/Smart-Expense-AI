@@ -1,0 +1,40 @@
+# render.yaml — SmartExpenseAI Render Blueprint
+# https://render.com/docs/blueprint-spec
+# IMPORTANT: Never commit real secrets here. Set SECRET_KEY and DATABASE_URL
+# in the Render Dashboard under Environment > Environment Variables.
+
+services:
+  - type: web
+    name: smartexpenseai
+    runtime: python
+    region: singapore  # Choose closest to your users
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+
+    envVars:
+      - key: SECRET_KEY
+        # ⚠️ Set this to a random 64-char hex string in the Render Dashboard
+        # python -c "import secrets; print(secrets.token_hex(32))"
+        value: REPLACE_IN_RENDER_DASHBOARD
+
+      - key: DATABASE_URL
+        # ⚠️ Render will inject this automatically if you attach a PostgreSQL database.
+        # Format: postgresql://user:password@host:5432/dbname
+        fromDatabase:
+          name: smartexpenseai-db
+          property: connectionString
+
+      - key: ALLOWED_ORIGINS
+        # Set to your actual frontend domain, e.g.: https://smartexpenseai.onrender.com
+        value: "*"
+
+      - key: PYTHON_VERSION
+        value: "3.11.0"
+
+# Persistent PostgreSQL database
+databases:
+  - name: smartexpenseai-db
+    plan: free
+    region: singapore

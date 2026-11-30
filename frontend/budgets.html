@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budgets - SmartExpenseAI</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="/dashboard" class="nav-brand">
+            <div class="nav-brand-icon">₹</div>
+            SmartExpense<span>AI</span>
+        </a>
+
+        <ul class="nav-menu">
+            <li><a href="/dashboard" class="nav-link">Dashboard</a></li>
+            <li><a href="/transactions" class="nav-link">Transactions</a></li>
+            <li><a href="/budgets" class="nav-link active">Budgets</a></li>
+            <li><a href="/analytics" class="nav-link">Analytics</a></li>
+            <li><a href="/predictions" class="nav-link">ML Forecast</a></li>
+        </ul>
+
+        <div id="user-profile"></div>
+    </nav>
+
+    <main class="container">
+        <div class="page-header">
+            <div>
+                <h1 class="page-title">Budget Management</h1>
+                <p class="page-subtitle">Track category and overall spending limits against real-time expense data</p>
+            </div>
+
+            <button class="btn btn-primary" id="btn-set-budget-page">+ Set Budget Limit</button>
+        </div>
+
+        <!-- Month/Year Selector -->
+        <div class="card" style="margin-bottom: 2rem; padding: 1.25rem;">
+            <div style="display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;">
+                <span style="font-weight: 600; color: var(--text-muted);">Select Period:</span>
+                <select id="select-month" class="form-select" style="width: auto;">
+                    <option value="1">January</option>
+                    <option value="2">February</option>
+                    <option value="3">March</option>
+                    <option value="4">April</option>
+                    <option value="5">May</option>
+                    <option value="6">June</option>
+                    <option value="7">July</option>
+                    <option value="8">August</option>
+                    <option value="9">September</option>
+                    <option value="10">October</option>
+                    <option value="11">November</option>
+                    <option value="12">December</option>
+                </select>
+
+                <select id="select-year" class="form-select" style="width: auto;">
+                    <option value="2025">2025</option>
+                    <option value="2026" selected>2026</option>
+                    <option value="2027">2027</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Budgets Grid -->
+        <div class="grid-2" id="budgets-grid">
+            <div class="card" style="grid-column: 1 / -1; text-align: center; padding: 3rem; color: var(--text-muted);">
+                Loading budget statuses...
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal: Set Budget -->
+    <div class="modal-backdrop" id="modal-set-budget">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 class="modal-title">Set Monthly Budget</h3>
+                <button class="btn-close" id="close-set-budget">&times;</button>
+            </div>
+            <form id="form-set-budget">
+                <div class="form-group">
+                    <label class="form-label" for="budget-category">Target Category (Leave blank for Overall Monthly)</label>
+                    <select id="budget-category" class="form-select">
+                        <option value="">-- Overall Monthly Budget --</option>
+                        <option value="Food">Food</option>
+                        <option value="Shopping">Shopping</option>
+                        <option value="Transport">Transport</option>
+                        <option value="Entertainment">Entertainment</option>
+                        <option value="Utilities">Utilities</option>
+                        <option value="Healthcare">Healthcare</option>
+                        <option value="Rent">Rent</option>
+                        <option value="Subscriptions">Subscriptions</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="budget-amount">Budget Amount (₹)</label>
+                    <input type="number" step="1" min="1" id="budget-amount" class="form-input" placeholder="e.g. 25000" required>
+                </div>
+
+                <div class="grid-2" style="margin-bottom: 0;">
+                    <div class="form-group">
+                        <label class="form-label" for="budget-month">Month</label>
+                        <select id="budget-month" class="form-select" required>
+                            <option value="1">January</option>
+                            <option value="2">February</option>
+                            <option value="3">March</option>
+                            <option value="4">April</option>
+                            <option value="5">May</option>
+                            <option value="6">June</option>
+                            <option value="7">July</option>
+                            <option value="8">August</option>
+                            <option value="9">September</option>
+                            <option value="10">October</option>
+                            <option value="11">November</option>
+                            <option value="12">December</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="budget-year">Year</label>
+                        <input type="number" id="budget-year" class="form-input" value="2026" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Set Budget Limit</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="/static/js/api.js"></script>
+    <script src="/static/js/auth.js"></script>
+    <script src="/static/js/budgets.js"></script>
+</body>
+</html>

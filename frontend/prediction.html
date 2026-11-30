@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ML Expense Forecast - SmartExpenseAI</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="/dashboard" class="nav-brand">
+            <div class="nav-brand-icon">₹</div>
+            SmartExpense<span>AI</span>
+        </a>
+
+        <ul class="nav-menu">
+            <li><a href="/dashboard" class="nav-link">Dashboard</a></li>
+            <li><a href="/transactions" class="nav-link">Transactions</a></li>
+            <li><a href="/budgets" class="nav-link">Budgets</a></li>
+            <li><a href="/analytics" class="nav-link">Analytics</a></li>
+            <li><a href="/predictions" class="nav-link active">ML Forecast</a></li>
+        </ul>
+
+        <div id="user-profile"></div>
+    </nav>
+
+    <main class="container">
+        <div class="page-header">
+            <div>
+                <h1 class="page-title">Machine Learning Expense Prediction</h1>
+                <p class="page-subtitle">Chronological time-series forecasting powered by Scikit-Learn RandomForest & Regression models</p>
+            </div>
+
+            <button class="btn btn-primary" id="btn-retrain-ml">🔄 Retrain ML Model Now</button>
+        </div>
+
+        <!-- Prediction Status Banner -->
+        <div id="pred-status-card" style="margin-bottom: 2rem;">
+            <div class="card" style="text-align: center; padding: 2rem; color: var(--text-muted);">
+                Evaluating historical data and loading ML forecast...
+            </div>
+        </div>
+
+        <!-- Model Evaluation Metrics Grid -->
+        <div class="grid-4" id="pred-metrics-grid" style="display: none;">
+            <div class="card metric-card">
+                <div class="metric-title">Selected Model</div>
+                <div class="metric-value" id="val-model-name" style="font-size: 1.2rem;">RandomForest</div>
+                <div class="metric-subtitle">Best validation accuracy</div>
+            </div>
+
+            <div class="card metric-card">
+                <div class="metric-title">Mean Absolute Error (MAE)</div>
+                <div class="metric-value" id="val-mae">₹0</div>
+                <div class="metric-subtitle">Average error margin</div>
+            </div>
+
+            <div class="card metric-card">
+                <div class="metric-title">Root Mean Sq. Error (RMSE)</div>
+                <div class="metric-value" id="val-rmse">₹0</div>
+                <div class="metric-subtitle">Standard deviation of errors</div>
+            </div>
+
+            <div class="card metric-card">
+                <div class="metric-title">R² Accuracy Score</div>
+                <div class="metric-value" id="val-r2">0.00</div>
+                <div class="metric-subtitle">Variance explained ratio</div>
+            </div>
+        </div>
+
+        <!-- Chart and Feature Importances Grid -->
+        <div class="grid-2" id="pred-charts-card" style="display: none;">
+            <div class="card">
+                <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 1rem;">Historical Spending vs ML Prediction</h3>
+                <div style="height: 320px; position: relative;">
+                    <canvas id="predictionChart"></canvas>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.4rem;">Feature Importance Breakdown</h3>
+                <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 1.2rem;">
+                    Key economic and behavioural factors driving the ML spending forecast.
+                </p>
+                <div id="feature-importances-container">
+                    <p style="color: var(--text-muted);">Loading feature importances...</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="/static/js/api.js"></script>
+    <script src="/static/js/auth.js"></script>
+    <script src="/static/js/predictions.js"></script>
+</body>
+</html>
